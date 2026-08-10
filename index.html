@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>🍽️ Restaurant</h2>
+        <ul>
+            <li>Dashboard</li>
+            <li>Menu</li>
+            <li>Orders</li>
+            <li>Customers</li>
+            <li>Billing</li>
+            <li>Settings</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <header>
+            <h1>Restaurant Dashboard</h1>
+        </header>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total Orders</h3>
+                <p id="total-orders">150</p>
+            </div>
+            <div class="card">
+                <h3>Revenue</h3>
+                <p id="revenue">$3,500</p>
+            </div>
+            <div class="card">
+                <h3>Customers</h3>
+                <p id="customers">90</p>
+            </div>
+            <div class="card">
+                <h3>Available Tables</h3>
+                <p id="available-tables">12</p>
+            </div>
+        </section>
+
+        <section class="menu">
+            <h2>Menu Items</h2>
+
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <h3>Pizza</h3>
+                    <p>$12</p>
+                    <button type="button" class="order-btn" data-item="Pizza" data-price="12">Add Order</button>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Burger</h3>
+                    <p>$8</p>
+                    <button type="button" class="order-btn" data-item="Burger" data-price="8">Add Order</button>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Pasta</h3>
+                    <p>$10</p>
+                    <button type="button" class="order-btn" data-item="Pasta" data-price="10">Add Order</button>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Cold Drink</h3>
+                    <p>$3</p>
+                    <button type="button" class="order-btn" data-item="Cold Drink" data-price="3">Add Order</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="orders">
+            <h2>Recent Orders</h2>
+
+            <table id="order-table">
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Item</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>#101</td>
+                    <td>John</td>
+                    <td>Pizza</td>
+                    <td>Completed</td>
+                </tr>
+
+                <tr>
+                    <td>#102</td>
+                    <td>Emma</td>
+                    <td>Burger</td>
+                    <td>Preparing</td>
+                </tr>
+
+                <tr>
+                    <td>#103</td>
+                    <td>David</td>
+                    <td>Pasta</td>
+                    <td>Pending</td>
+                </tr>
+            </table>
+        </section>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
